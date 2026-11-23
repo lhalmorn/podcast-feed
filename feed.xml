@@ -14,6 +14,24 @@
     <itunes:owner><itunes:name>Lochie Halloway</itunes:name></itunes:owner>
     <itunes:category text="Business"/>
 <item>
+<title>MIM round table: my section, read through</title>
+<description>My two-minute section for the Morningstar Investment Management media round table on 24 November 2026: why the biggest Australian stocks look expensive, the gap between our fair values for the largest stocks and the smaller ones, and why selection matters. Contains unpublished Morningstar Equity Research views.</description>
+<pubDate>Mon, 23 Nov 2026 10:51:00 +0000</pubDate>
+<enclosure url="https://lhalmorn.github.io/podcast-feed/audio/20261124_mim_round_table_my_section.mp3" length="1647639" type="audio/mpeg"/>
+<guid isPermaLink="false">2b09638f808b2830dc1f0f52284d5b2cf5abc520</guid>
+<itunes:duration>00:01:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>MIM round table: primer on the 2027 outlook</title>
+<description>A primer on the parts of Morningstar Investment Management's Australian and Global Market Outlook 2027 that sit around the small and mid cap slide: who wrote what, what each piece argues, how the Equity Research view connects, and what to stay away from.</description>
+<pubDate>Mon, 23 Nov 2026 10:50:00 +0000</pubDate>
+<enclosure url="https://lhalmorn.github.io/podcast-feed/audio/20261124_mim_outlook_2027_primer.mp3" length="8567370" type="audio/mpeg"/>
+<guid isPermaLink="false">c81aeda24fd54b2a15034f657a6430be4f0c1295</guid>
+<itunes:duration>00:08:55</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Cochlear 2: The 2023 investor day, what they said versus what happened</title>
 <description>Cochlear's Capital Markets Day of October 2023 in management's own words, the six targets it set, what happened year by year to FY26 (the strong first year, the guidance misses, the April 2026 cut), and eight things to listen for at the November 2026 investor day. Company sources only, no Morningstar view.</description>
 <pubDate>Thu, 12 Nov 2026 09:01:00 +0000</pubDate>
